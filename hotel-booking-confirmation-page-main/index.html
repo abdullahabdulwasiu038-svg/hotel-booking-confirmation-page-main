@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- displays site properly based on user's device -->
+
+  <link rel="icon" type="image/png" sizes="32x32" href="./assets/images/favicon-32x32.png">
+  <link rel="stylesheet" href="index.css">
+
+  <title>Frontend Mentor | Hotel booking confirmation page</title>
+
+  <!-- Feel free to remove these styles or customise in your own stylesheet 👍 -->
+  <style>
+    .attribution { font-size: 0.6875rem; text-align: center; }
+    .attribution a { color: hsl(228, 45%, 44%); }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="sidebar">
+
+        <!-- Sidebar starts -->
+         <div class="sidebar-header">
+
+           <div class="logo">
+             <img src="./assets/images/logo.svg" alt="">
+           </div>
+           <hr>
+           
+           <!-- Guest navigation -->
+           <div>
+             <nav>
+               <a href="/">
+                 <div class="num">
+                   <div class="nav-item">
+                     <img src="./assets/images/icon-bed.svg" alt="">
+                       <p>Your stay</p>
+                   </div>
+                   <div class="label">1</div>
+                 </div>
+               </a>
+               <a href="/" class="nav-item">
+                 <img src="./assets/images/icon-house.svg" alt="">
+                 <p>The house</p>
+               </a>
+               <a href="/" class="nav-item">
+                 <img src="./assets/images/icon-pin.svg" alt="">
+                 <p>Around town</p>
+               </a>
+               <a href="/" class="nav-item">
+                 <img src="./assets/images/icon-breakfast-outline.svg" alt="">
+                 <p>Breakfast</p>
+               </a>
+               <a href="/" class="nav-item">
+                 <img src="./assets/images/icon-mail.svg" alt="">
+                 <p>Messages</p>
+               </a>
+   
+             </nav>
+           </div>
+           
+         </div>
+        <!-- Sidebar footer -->
+        <div class="sidebar-footer">
+          <!-- Local weather -->
+           <div class="weather">
+             <p>Today in Cassis</p>
+             <p class="weather-num">27°</p>
+             <p>Sunny · light breeze</p>
+             <img src="./assets/images/icon-weather.svg" alt="icon" class="weather-icon">           
+           </div>
+           <hr>
+           <div class="mono">
+             Est. 1987
+             Maison Soleil · 12 Rue des Oliviers · Cassis
+             © 2026 Maison Soleil
+           </div>          
+        </div>
+        
+    </div>
+    <!-- Sidebar ends -->
+    <div class="main-content">
+      
+      <!-- Main content starts -->
+       <header>
+        <div>
+          <span class="mono">Booking · Confirmed</span>
+          <p class="main-content-logo"><span class="logo-1">Bienvenue, </span><span class="logo-2"><i>Lucia.</i></span></p>
+        </div>
+        <div>
+          <button class="btn"><a href="#">Print receipt</a></button>
+          <button><a href="#">Add to calendar</a></button>          
+        </div>
+       </header>
+       
+           
+      <!-- Booking cards start -->
+        <div class="booking">
+          <!-- Receipt card -->
+          <div class="receipt">
+            <header>
+              <div>
+                <div>Receipt</div>
+                <div>Your stay</div>
+              </div>
+              <div>
+                <div> № MS-2026</div>
+                <div>0421-AH</div>
+              </div>
+            </header>
+            <div class="reps">
+              <div>
+                <p>Check in</p>
+                <p class="date">25 Apr</p>
+                <p>Saturday · 15:00</p>
+              </div>
+              <div>
+                <p>Check out</p>
+                <p class="date">29 Apr</p>
+                <p>Wednesday · 11:00</p>
+              </div>
+            </div>
+            <div class="rep">
+              <div>
+                Room · La Garrigue · 4 nights
+              </div>
+              <div>€ 620.00</div>
+            </div>
+            <div class="rep">
+              <div>
+                Breakfast · 2 guests
+              </div>
+              <div>€ 96.00</div>
+            </div>
+            <div class="rep">
+              <div>
+                Tourist tax
+              </div>
+              <div>€ 14.40</div>
+            </div>
+        
+            <hr>
+            <div class="rep">
+              <div>Total paid</div>
+              <div>€ 730.40</div>
+            </div>
+            <div class="rep">
+              <div>Paid · Wise · GBP</div>
+              <img src="./assets/images/icon-barcode.svg" alt="">
+            </div>
+          </div>
+          <!-- Barcode image -->
+          <div class="barcode">
+            <hr>
+            <!-- Note from host card -->
+            <header class="header">
+              <div class="mono">
+                Welcome
+              </div>
+              <div><img src="./assets/images/icon-sun.svg" alt="" class="sun"></div>
+            </header>
+            <div>
+              <p><i>A note from your host, .</i></p>
+              <h3><i>Margaux</i></h3>
+              <p>We're so glad you're coming. The shutters will be open, the lemonade cold, and the cat - Poivre - pretending
+                not to
+                notice you.</p>
+            </div>
+        
+            <span class="mono">Room</span>
+            La Garrigue
+          </div>
+        </div>
+    
+      <!-- Booking cards end -->
+    
+      <!-- Guest info row starts -->
+      <div class="card">
+         <!-- Arrival -->
+          <div class="form">
+            <div class="card-header">
+              <div class="arrival">
+                <img src="./assets/images/icon-key.svg" alt="" class="key">
+                <p>ARRIVAL</p>
+              </div>
+              <div>
+              01
+              </div>
+            </div>
+            
+            <h3 class="semi">Check-in from 15:00</h3>
+            <p class="password">Sat, 25 April</p>
+            <p>Ring the brass bell by the blue door. If we're at the market, the key is in the terracotta pot by the olive
+              tree.</p>
+            </div>
+
+            <!-- Wifi -->
+            <div class="form">
+              <div class="card-header">
+                <div class="wifi">
+                  <img src="./assets/images/icon-wifi.svg" alt="" class="wif">
+                  <p>WIFI</p>
+                </div>
+                <div>
+                  02
+                </div>
+              </div>
+              <h3 class="semi">Le Soleil . Guest</h3>
+              <p class="password">Password below</p>
+              <div class="num">
+                <p>Network</p>
+                <p>Le Soleil · Guest</p>
+              </div>
+              <div class="num">
+                <p>Password</p>
+                <p>soleil-2026 Copy</p>
+              </div>
+            </div>
+            <!-- Breakfast -->
+            <div class="form">
+              <div class="card-header">
+                <div class="breakfast">
+                  <img src="./assets/images/icon-breakfast.svg" alt="" class="bell">
+                  <p>BREAKFAST</p>
+                </div>
+                <div>
+                  03
+                </div>
+              </div>
+              <h3 class="semi">Served 8 - 10:30</h3>
+              <p class="password">On the terrace</p>
+              <p>Fresh figs, Marseille honey, pain au levain, and espresso. Gluten-free option? Leave a note the night before.</p>
+            </div>
+      </div>
+    <footer class="attribution">
+      Challenge by <a href="https://www.frontendmentor.io?ref=challenge">Frontend Mentor</a>.
+      Coded by <a href="#">Abdullah</a>.
+    </footer>
+
+    <!-- <img src="./design/desktop-design.jpg" alt=""> -->
+  </div>
+
+</body>
+</html>

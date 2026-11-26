@@ -1,0 +1,262 @@
+@import url('https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,100..900;1,9..144,100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Fraunces:ital,opsz,wght@0,9..144,100..900;1,9..144,100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=DM+Mono:ital,wght@0,300;0,400;0,500;1,300;1,400;1,500&family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Fraunces:ital,opsz,wght@0,9..144,100..900;1,9..144,100..900&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background-color: #fbf6f0;
+    font-family: "Fraunces", serif;
+}
+
+.container{
+    display: flex;
+    justify-content: center;
+    height: 100vh;
+}
+
+.sidebar{   
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    margin: 20px;
+    justify-content: space-between;
+}
+
+.main-content{
+    flex: 5;
+    border-left: 1px solid black;
+    padding: 30px;
+}
+.weather{
+    background-color: hsl(45, 100%, 74%);
+    border-radius: 10px;
+    padding: 10px;
+    position: relative;
+    overflow: hidden;
+    margin-bottom: 10px;
+}
+.weather-icon{
+    position: absolute;
+    right: -10px;
+    top: -20px;
+    
+}
+.weather-num{
+    font-size: 30px;
+    font-weight: 300;
+    font-family: "Fraunces", serif;
+}
+.mono{
+    font-family: "DM Mono", monospace;
+    font-size: 12px;
+}
+
+.nav-item{
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    margin-top: 10px;
+    font-size: 15px;
+}
+.num{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.Booking{
+    display: flex;
+}
+.key{
+    background-color: hsl(15, 69%, 37%);
+    border-radius: 5px;
+    padding: 5px;
+}
+
+.wif{
+    background-color: hsl(230, 49%, 56%);
+    border-radius: 5px;
+    padding: 5px;
+}
+
+.bell{
+    background-color: hsl(340, 48%, 52%);
+    border-radius: 5px;
+    padding: 5px;
+}
+a{
+    text-decoration: none;
+    color: black;
+}
+.label{
+    width: 15px;
+    height: 15px;
+    border-radius: 50%;
+    background-color: hsl(15, 69%, 37%);
+    display: flex;
+    justify-content: center;
+    color: white;
+    font-size: 12px;
+    align-items: center;
+    margin-top: 10px;
+}
+header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+button{
+    border-radius: 20px;
+    padding: 2px;
+    width: 130px;
+    background-color: hsl(33, 15%, 15%);
+    border: 0.5px solid hsl(33, 15%, 15%);
+}
+button a{
+    color: hsl(30, 24%, 93%);
+}
+.btn{
+    border-radius: 20px;
+    padding: 2px;
+    width: 100px;
+    background-color: #fbf6f0;
+    border: 0.5px solid hsl(33, 15%, 15%);
+}
+.btn a{
+    color: hsl(33, 15%, 15%);
+}
+.logo-1{
+    color: hsl(33, 15%, 15%);
+    font-size: 30px;
+    font-weight: 400;
+}
+.logo-2{
+    color: hsl(15, 69%, 37%);
+    font-size: 30px;
+    font-weight: 400;
+}
+.card{
+    display: flex;
+    gap: 15px;
+    align-items: center;
+}
+.form{
+    flex: 1;
+    background-color: white;
+    font-family: "DM Sans", sans-serif;
+    padding:20px;
+    border-radius: 10px;
+    border: 1px solid lightgray;
+    height: 200px;
+}
+
+.arrival{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-family: "DM Mono", sans-serif;
+    font-weight: 500;
+    color: hsl(15, 69%, 37%);
+    font-size: 12px;
+    margin-bottom: 10px;
+}
+.wifi{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-family: "DM Mono", sans-serif;
+    font-weight: 500;
+    color: hsl(230, 49%, 56%);
+    font-size: 12px;
+    margin-bottom: 10px;
+}
+.breakfast{
+    margin-bottom: 10px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-family: "DM Sans", sans-serif;
+    font-weight: 500;
+    color: hsl(340, 48%, 52%);
+    font-size: 12px;
+}
+
+.card-header{
+    color: hsl(15, 69%, 37%);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.semi{
+    font-family: "Fraunces", serif;
+    font-weight:400;
+    font-size: 16px;
+    margin-bottom: 5px;
+}
+.password{
+    font-size: 8px;
+    margin-bottom: 5px;
+}
+.receipt{
+    width: 300px;
+    background-color: white;
+    border-radius: 20px;
+    padding: 10px;
+    font-size: 12px;
+    font-family: "Mono Dans", monospace;
+    transform: rotate(-3deg);
+}
+.rep{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.reps{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-left: 30px;
+    margin-right: 30px;
+    margin-top: 40px;
+    margin-bottom: 20px;
+}
+.date{
+    font-size: 20px;
+}
+.rep div{
+    margin-bottom: 10px;
+}
+.barcode{
+    background-color:hsl(15, 74%, 41%);
+    position: relative;
+    width: 300px;
+    border-radius: 20px;
+    padding: 10px;
+    font-size: 12px;
+    color: wheat;
+    height: 280px;
+    transform: rotate(3deg);
+}
+.sun{
+    position: absolute;
+    top: 3;
+    right: 0;
+    size: 10px;
+}
+.barcode div{
+    margin-bottom: 70px;
+}
+.booking{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 30px;
+}
+
+/* font-family: "DM Sans", sans-serif; */
+/* font-family: "Fraunces", serif; */
